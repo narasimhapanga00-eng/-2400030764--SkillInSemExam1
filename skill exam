@@ -1,0 +1,63 @@
+import React from 'react';
+
+const UserCard = (props) => {
+  const { name, age, bio } = props;
+
+  const cardStyle = {
+    border: '1px solid #ccc',
+    borderRadius: '12px',
+    boxShadow: '0 4px 8px rgba(0,0,0,0.1)',
+    padding: '20px',
+    width: '250px',
+    textAlign: 'center',
+    backgroundColor: '#f9f9f9',
+    fontFamily: 'Arial, sans-serif',
+    margin: '10px auto'
+  };
+
+  const nameStyle = {
+    fontSize: '1.5rem',
+    fontWeight: 'bold',
+    color: '#333'
+  };
+
+  const ageStyle = {
+    color: '#777',
+    fontSize: '1rem',
+    margin: '5px 0'
+  };
+
+  const bioStyle = {
+    color: '#555',
+    fontSize: '0.95rem'
+  };
+
+  return (
+    <div style={cardStyle}>
+      <h2 style={nameStyle}>{name}</h2>
+      <p style={ageStyle}>Age: {age}</p>
+      <p style={bioStyle}>{bio}</p>
+    </div>
+  );
+};
+
+export default UserCard;
+
+app.js code
+
+import React from 'react';
+import UserCard from './UserCard';
+
+function App() {
+  return (
+    <div>
+      <UserCard 
+        name="Narasimha Panga" 
+        age={19} 
+        bio="A passionate engineering student who loves coding and learning new technologies." 
+      />
+    </div>
+  );
+}
+
+export default App;
